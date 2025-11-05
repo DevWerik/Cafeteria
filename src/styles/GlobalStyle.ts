@@ -1,4 +1,4 @@
-import { createGlobalStyle } from 'styled-components'
+import { createGlobalStyle } from "styled-components";
 
 export const GlobalStyle = createGlobalStyle`
   :root { color-scheme: light; }
@@ -9,7 +9,10 @@ export const GlobalStyle = createGlobalStyle`
     color: ${({ theme }) => theme.colors.base.text};
     -webkit-font-smoothing: antialiased;
   }
-  h1,h2,h3,h4,h5,h6 { font-family: ${({ theme }) => theme.fonts.heading}; color: ${({ theme }) => theme.colors.base.title}; line-height: 1.3; }
-  p, span, input, button, label { font-family: ${({ theme }) => theme.fonts.body}; line-height: 1.3; }
+  h1,h2,h3,h4,h5,h6 { font-family: ${({ theme }) =>
+    theme.fonts.heading}; color: ${({ theme }) =>
+  theme.colors.base.title}; line-height: 1.3; }
+  p, span, input, button, label { font-family: ${({ theme }) =>
+    theme.fonts.body}; line-height: 1.3; }
   button { cursor: pointer; }
-`
+`;

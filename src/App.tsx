@@ -1,13 +1,12 @@
-// src/App.tsx
 import { ThemeProvider } from 'styled-components'
 import { theme } from './styles/theme'
 import { GlobalStyle } from './styles/GlobalStyle'
 import { IconButtonWithBadge } from './components/IconButtonWithBadge'
-import { ShoppingCart } from './icons'
+import { ShoppingCartIcon as ShoppingCart} from './icons'
 import { CoffeeCard } from './components/CoffeeCard'
 import { useState } from 'react'
 
-export default function App() {
+export function App() {
   const [qty, setQty] = useState(1)
   const [cart, setCart] = useState(0)
   return (
